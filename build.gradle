@@ -1,0 +1,20 @@
+plugins {
+    id 'application'
+}
+
+group = 'org.pucmm'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Librería para parsear HTML
+    implementation 'org.jsoup:jsoup:1.17.2'
+}
+
+application {
+    // Define la clase principal según tu estructura de carpetas
+    mainClass = 'org.pucmm.eventos.Main'
+}
